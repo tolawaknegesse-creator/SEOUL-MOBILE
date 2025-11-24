@@ -1,0 +1,138 @@
+[
+  {
+    "name": "iPhone 13",
+    "category": "phone",
+    "price": 520,
+    "condition": "Used (Excellent)",
+    "img": "img/iphone13.jpg",
+    "specs": {
+      "Storage": "128GB",
+      "Chipset": "A15 Bionic",
+      "Camera": "12MP Dual",
+      "Battery": "3227mAh",
+      "Display": "6.1 OLED"
+    }
+  },
+  {
+    "name": "iPhone 14 Pro",
+    "category": "phone",
+    "price": 890,
+    "condition": "New",
+    "img": "img/iphone14pro.jpg",
+    "specs": {
+      "Storage": "256GB",
+      "Chipset": "A16 Bionic",
+      "Camera": "48MP Triple",
+      "Battery": "3200mAh",
+      "Display": "6.1 ProMotion"
+    }
+  },
+  {
+    "name": "Samsung Galaxy S22",
+    "category": "phone",
+    "price": 480,
+    "condition": "Used (Excellent)",
+    "img": "img/s22.jpg",
+    "specs": {
+      "Storage": "128GB",
+      "Chipset": "Snapdragon 8 Gen 1",
+      "Camera": "50MP Triple",
+      "Battery": "3700mAh",
+      "Display": "6.1 AMOLED 120Hz"
+    }
+  },
+  {
+    "name": "Samsung Galaxy Tab S7",
+    "category": "tablet",
+    "price": 350,
+    "condition": "Used (Excellent)",
+    "img": "img/tabs7.jpg",
+    "specs": {
+      "Storage": "128GB",
+      "Display": "11-inch 120Hz",
+      "Battery": "8000mAh",
+      "Chipset": "Snapdragon 865+",
+      "Camera": "13MP"
+    }
+  },
+  {
+    "name": "iPad Pro 11 (2021)",
+    "category": "tablet",
+    "price": 620,
+    "condition": "New",
+    "img": "img/ipadpro11.jpg",
+    "specs": {
+      "Storage": "128GB",
+      "Chipset": "M1",
+      "Battery": "7538mAh",
+      "Display": "11-inch Liquid Retina",
+      "Camera": "12MP"
+    }
+  },
+  {
+    "name": "AirPods Pro 2",
+    "category": "headset",
+    "price": 220,
+    "condition": "New",
+    "img": "img/airpodspro2.jpg",
+    "specs": {
+      "Noise Cancelling": "Active",
+      "Chip": "H2",
+      "Battery": "30h with case",
+      "Connectivity": "Bluetooth 5.3"
+    }
+  },
+  {
+    "name": "Samsung Galaxy Buds 2 Pro",
+    "category": "headset",
+    "price": 140,
+    "condition": "Used (Excellent)",
+    "img": "img/buds2pro.jpg",
+    "specs": {
+      "Noise Cancelling": "Active",
+      "Battery": "29h with case",
+      "Connectivity": "Bluetooth 5.3",
+      "Water Resistance": "IPX7"
+    }
+  },
+  {
+    "name": "iPhone 12",
+    "category": "phone",
+    "price": 380,
+    "condition": "Used (Excellent)",
+    "img": "img/iphone12.jpg",
+    "specs": {
+      "Storage": "64GB",
+      "Chipset": "A14 Bionic",
+      "Camera": "12MP Dual",
+      "Battery": "2815mAh",
+      "Display": "6.1 OLED"
+    }
+  },
+  {
+    "name": "Lenovo Tab M10",
+    "category": "tablet",
+    "price": 150,
+    "condition": "Used (Excellent)",
+    "img": "img/lenovom10.jpg",
+    "specs": {
+      "Storage": "64GB",
+      "Display": "10.1-inch",
+      "Battery": "4850mAh",
+      "Camera": "8MP"
+    }
+  },
+  {
+    "name": "Sony WH-1000XM4",
+    "category": "headset",
+    "price": 280,
+    "condition": "Used (Excellent)",
+    "img": "img/sonyxm4.jpg",
+    "specs": {
+      "Noise Cancelling": "Industry-leading",
+      "Battery": "30h",
+      "Connectivity": "Bluetooth 5.0",
+      "Charging": "USB-C"
+    }
+  }
+]
